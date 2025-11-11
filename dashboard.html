@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - CareerCompass</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">CareerCompass</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="blog.html">Resources</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <div class="user-menu">
+                    <span class="user-greeting">Hello, Student!</span>
+                    <button class="btn btn-outline" onclick="handleLogout()">Logout</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Dashboard Content -->
+    <main class="main dashboard-main">
+        
+        <!-- Dashboard Header -->
+        <section class="dashboard-header">
+            <div class="container">
+                <div class="welcome-section">
+                    <h1>Welcome to Your Learning Dashboard</h1>
+                    <p>Track your progress, manage your study plans, and achieve your career goals</p>
+                </div>
+                
+                <!-- Quick Stats -->
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">🎯</div>
+                        <div class="stat-info">
+                            <h3>3</h3>
+                            <p>Career Tests Taken</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-info">
+                            <h3>2</h3>
+                            <p>Active Study Plans</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">📈</div>
+                        <div class="stat-info">
+                            <h3>75%</h3>
+                            <p>Overall Progress</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-info">
+                            <h3>5</h3>
+                            <p>Achievements</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dashboard Grid -->
+        <section class="dashboard-grid">
+            <div class="container">
+                <div class="grid-layout">
+                    
+                    <!-- Progress Overview -->
+                    <div class="dashboard-card progress-card">
+                        <div class="card-header">
+                            <h3>📊 Progress Overview</h3>
+                            <button class="btn btn-small btn-outline">View Details</button>
+                        </div>
+                        <div class="progress-overview">
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Software Engineering Path</span>
+                                    <span class="progress-percentage">75%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Data Structures & Algorithms</span>
+                                    <span class="progress-percentage">60%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 60%"></div>
+                                </div>
+                            </div>
+                            <div class="progress-item">
+                                <div class="progress-label">
+                                    <span>Web Development</span>
+                                    <span class="progress-percentage">85%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Study Calendar -->
+                    <div class="dashboard-card calendar-card">
+                        <div class="card-header">
+                            <h3>📅 Study Calendar</h3>
+                            <button class="btn btn-small btn-primary" onclick="openTool('career-calendar')">View Full Calendar</button>
+                        </div>
+                        <div class="mini-calendar">
+                            <div class="calendar-header">
+                                <h4>December 2024</h4>
+                            </div>
+                            <div class="calendar-grid">
+                                <div class="day-header">Sun</div>
+                                <div class="day-header">Mon</div>
+                                <div class="day-header">Tue</div>
+                                <div class="day-header">Wed</div>
+                                <div class="day-header">Thu</div>
+                                <div class="day-header">Fri</div>
+                                <div class="day-header">Sat</div>
+                                
+                                <div class="calendar-day"></div>
+                                <div class="calendar-day"></div>
+                                <div class="calendar-day">1</div>
+                                <div class="calendar-day">2</div>
+                                <div class="calendar-day">3</div>
+                                <div class="calendar-day">4</div>
+                                <div class="calendar-day">5</div>
+                                
+                                <div class="calendar-day">6</div>
+                                <div class="calendar-day study-day">7</div>
+                                <div class="calendar-day">8</div>
+                                <div class="calendar-day study-day">9</div>
+                                <div class="calendar-day">10</div>
+                                <div class="calendar-day">11</div>
+                                <div class="calendar-day">12</div>
+                                
+                                <div class="calendar-day">13</div>
+                                <div class="calendar-day study-day">14</div>
+                                <div class="calendar-day current-day">15</div>
+                                <div class="calendar-day study-day">16</div>
+                                <div class="calendar-day">17</div>
+                                <div class="calendar-day">18</div>
+                                <div class="calendar-day">19</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Activity -->
+                    <div class="dashboard-card activity-card">
+                        <div class="card-header">
+                            <h3>🔔 Recent Activity</h3>
+                            <button class="btn btn-small btn-outline">View All</button>
+                        </div>
+                        <div class="activity-list">
+                            <div class="activity-item">
+                                <div class="activity-icon success">✓</div>
+                                <div class="activity-content">
+                                    <p><strong>Career Test Completed</strong></p>
+                                    <span>Technology field recommended - 2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon info">📚</div>
+                                <div class="activity-content">
+                                    <p><strong>Study Plan Updated</strong></p>
+                                    <span>Web Development track - 1 day ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon warning">⏰</div>
+                                <div class="activity-content">
+                                    <p><strong>Study Reminder</strong></p>
+                                    <span>Data Structures practice - 2 days ago</span>
+                                </div>
+                            </div>
+                            <div class="activity-item">
+                                <div class="activity-icon success">🏆</div>
+                                <div class="activity-content">
+                                    <p><strong>Achievement Unlocked</strong></p>
+                                    <span>First Week Complete - 3 days ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Career Recommendations -->
+                    <div class="dashboard-card recommendations-card">
+                        <div class="card-header">
+                            <h3>🎯 Your Career Path</h3>
+                            <button class="btn btn-small btn-primary" onclick="openModal('career-test')">Retake Test</button>
+                        </div>
+                        <div class="career-recommendations">
+                            <div class="recommendation-item">
+                                <div class="rec-icon">💻</div>
+                                <div class="rec-content">
+                                    <h4>Software Engineer</h4>
+                                    <p>Best match: 95% compatibility</p>
+                                    <span class="salary-range">₹4-25L per year</span>
+                                </div>
+                            </div>
+                            <div class="recommendation-item">
+                                <div class="rec-icon">📊</div>
+                                <div class="rec-content">
+                                    <h4>Data Scientist</h4>
+                                    <p>Good match: 87% compatibility</p>
+                                    <span class="salary-range">₹6-40L per year</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Study Plans -->
+                    <div class="dashboard-card study-plans-card">
+                        <div class="card-header">
+                            <h3>📋 Active Study Plans</h3>
+                            <button class="btn btn-small btn-primary" onclick="createPersonalizedPlan('Software Engineer')">Create New</button>
+                        </div>
+                        <div class="study-plans-list">
+                            <div class="plan-item">
+                                <div class="plan-header">
+                                    <h4>Software Engineering Bootcamp</h4>
+                                    <span class="plan-status active">Active</span>
+                                </div>
+                                <div class="plan-details">
+                                    <div class="plan-progress">
+                                        <span>Week 8 of 24</span>
+                                        <div class="mini-progress-bar">
+                                            <div class="mini-progress-fill" style="width: 33%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-actions">
+                                        <button class="btn btn-small btn-outline">Continue</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="plan-item">
+                                <div class="plan-header">
+                                    <h4>Data Structures Mastery</h4>
+                                    <span class="plan-status paused">Paused</span>
+                                </div>
+                                <div class="plan-details">
+                                    <div class="plan-progress">
+                                        <span>Week 5 of 12</span>
+                                        <div class="mini-progress-bar">
+                                            <div class="mini-progress-fill" style="width: 42%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="plan-actions">
+                                        <button class="btn btn-small btn-primary">Resume</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="dashboard-card achievements-card">
+                        <div class="card-header">
+                            <h3>🏆 Achievements</h3>
+                            <button class="btn btn-small btn-outline">View All</button>
+                        </div>
+                        <div class="achievements-grid">
+                            <div class="achievement-item earned">
+                                <div class="achievement-icon">🎯</div>
+                                <div class="achievement-info">
+                                    <h5>First Steps</h5>
+                                    <p>Completed career test</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item earned">
+                                <div class="achievement-icon">📚</div>
+                                <div class="achievement-info">
+                                    <h5>Study Streak</h5>
+                                    <p>7 days consistent</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item earned">
+                                <div class="achievement-icon">💡</div>
+                                <div class="achievement-info">
+                                    <h5>Knowledge Seeker</h5>
+                                    <p>100 hours studied</p>
+                                </div>
+                            </div>
+                            <div class="achievement-item locked">
+                                <div class="achievement-icon">🌟</div>
+                                <div class="achievement-info">
+                                    <h5>Rising Star</h5>
+                                    <p>Complete first course</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="dashboard-card quick-actions-card">
+                        <div class="card-header">
+                            <h3>⚡ Quick Actions</h3>
+                        </div>
+                        <div class="quick-actions-grid">
+                            <button class="action-btn" onclick="openModal('career-test')">
+                                <div class="action-icon">🧠</div>
+                                <span>Take Career Test</span>
+                            </button>
+                            <button class="action-btn" onclick="openTool('study-planner')">
+                                <div class="action-icon">📅</div>
+                                <span>Create Study Plan</span>
+                            </button>
+                            <button class="action-btn" onclick="openTool('college-finder')">
+                                <div class="action-icon">🏫</div>
+                                <span>Find Colleges</span>
+                            </button>
+                            <button class="action-btn" onclick="openTool('skills-test')">
+                                <div class="action-icon">🛠️</div>
+                                <span>Skills Assessment</span>
+                            </button>
+                            <button class="action-btn" onclick="scheduleConsultation()">
+                                <div class="action-icon">💬</div>
+                                <span>Book Counseling</span>
+                            </button>
+                            <button class="action-btn" onclick="openTool('progress-tracker')">
+                                <div class="action-icon">📈</div>
+                                <span>Track Progress</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>CareerCompass</h4>
+                    <p>Your personal guide to academic and career success.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="blog.html">Resources</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul class="footer-links">
+                        <li>📱 WhatsApp: +91-9876543210</li>
+                        <li>📧 support@careercompass.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CareerCompass. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Career Test Modal (Same as homepage) -->
+    <div id="career-testModal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('career-test')">&times;</span>
+            <div class="modal-header">
+                <h2>Update Your Career Assessment</h2>
+                <p>Retake the test to get updated recommendations</p>
+            </div>
+            
+            <div class="career-test-content">
+                <div class="test-info">
+                    <h3>Get Updated Recommendations:</h3>
+                    <div class="test-benefits">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🎯</span>
+                            <span>Refined career matches based on your growth</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">📈</span>
+                            <span>Updated salary expectations and trends</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🎓</span>
+                            <span>New college recommendations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="career-test-form" onsubmit="startCareerTest(event)">
+                    <div class="form-group">
+                        <label>Any changes in your interests?</label>
+                        <textarea name="interest_changes" placeholder="Tell us about any new interests or changes in your career preferences..." rows="3"></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current Skills You've Developed</label>
+                        <input type="text" name="new_skills" placeholder="e.g., Python, Web Development, Design" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span class="btn-text">Update Career Assessment</span>
+                        <span class="btn-loading" style="display: none;">
+                            <div class="loading"></div>
+                        </span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✓</span>
+            <span class="toast-message">Action completed successfully!</span>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

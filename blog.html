@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Guidance Blog - CareerCompass | Free Study Tips & Career Advice</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="blog-style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-compass"></i>
+                <span>CareerCompass</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="dashboard.html" class="nav-link">Dashboard</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="blog.html" class="nav-link active">Blog</a>
+                <a href="#contact" class="nav-link btn-primary">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="blog-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Career <span class="gradient-text">Guidance Blog</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Expert tips, study strategies, and career insights to help you succeed in your academic journey
+                </p>
+                <div class="hero-search">
+                    <div class="search-box">
+                        <input type="text" id="blogSearch" placeholder="Search articles, tips, careers...">
+                        <button onclick="searchBlogs()">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="featured-article">
+        <div class="container">
+            <div class="featured-badge">
+                <i class="fas fa-star"></i>
+                <span>Featured Article</span>
+            </div>
+            <div class="featured-content">
+                <div class="featured-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="featured-tag">Career Planning</div>
+                </div>
+                <div class="featured-text">
+                    <h2>Complete Guide: How to Choose Right Career After 12th</h2>
+                    <p>Discover the step-by-step process to identify your strengths, explore career options, and make informed decisions about your future. This comprehensive guide covers everything from self-assessment to career exploration.</p>
+                    <div class="article-meta">
+                        <div class="author-info">
+                            <div class="author-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="author-details">
+                                <span class="author-name">Rahul Sharma</span>
+                                <span class="publish-date">December 15, 2024</span>
+                            </div>
+                        </div>
+                        <div class="article-stats">
+                            <span><i class="fas fa-clock"></i> 8 min read</span>
+                            <span><i class="fas fa-eye"></i> 2.5K views</span>
+                        </div>
+                    </div>
+                    <button class="read-more-btn" onclick="openArticle('featured')">
+                        Read Full Article <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Filter -->
+    <section class="blog-categories">
+        <div class="container">
+            <div class="categories-header">
+                <h2>Browse by Category</h2>
+                <p>Find articles that match your interests</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card active" data-category="all" onclick="filterArticles('all')">
+                    <div class="category-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <h3>All Articles</h3>
+                    <span class="article-count">45 articles</span>
+                </div>
+                <div class="category-card" data-category="study-tips" onclick="filterArticles('study-tips')">
+                    <div class="category-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Study Tips</h3>
+                    <span class="article-count">12 articles</span>
+                </div>
+                <div class="category-card" data-category="career-planning" onclick="filterArticles('career-planning')">
+                    <div class="category-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Career Planning</h3>
+                    <span class="article-count">15 articles</span>
+                </div>
+                <div class="category-card" data-category="college-admission" onclick="filterArticles('college-admission')">
+                    <div class="category-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>College Admission</h3>
+                    <span class="article-count">10 articles</span>
+                </div>
+                <div class="category-card" data-category="exam-preparation" onclick="filterArticles('exam-preparation')">
+                    <div class="category-icon">
+                        <i class="fas fa-clipboard-list"></i>
+                    </div>
+                    <h3>Exam Preparation</h3>
+                    <span class="article-count">8 articles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Grid -->
+    <section class="articles-section">
+        <div class="container">
+            <div class="articles-header">
+                <h2>Latest Articles</h2>
+                <div class="sort-options">
+                    <select id="sortSelect" onchange="sortArticles()">
+                        <option value="latest">Latest First</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="trending">Trending</option>
+                    </select>
+                </div>
+            </div>
+            <div class="articles-grid" id="articlesGrid">
+                <!-- Study Tips Articles -->
+                <article class="article-card" data-category="study-tips">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <div class="article-category">Study Tips</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>10 Proven Study Techniques for Better Results</h3>
+                        <p>Discover scientifically-backed study methods that can improve your retention and understanding...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 5 min read</span>
+                                <span><i class="fas fa-eye"></i> 1.8K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('study-techniques')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="career-planning">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-compass"></i>
+                        </div>
+                        <div class="article-category">Career Planning</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Engineering vs Medical: Which Path is Right for You?</h3>
+                        <p>Compare these popular career paths based on interests, skills, job prospects, and salary potential...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 7 min read</span>
+                                <span><i class="fas fa-eye"></i> 3.2K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('engineering-vs-medical')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="college-admission">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="article-category">College Admission</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Top 10 Engineering Colleges in India 2024</h3>
+                        <p>Complete ranking of best engineering colleges with admission criteria, fees, and placement records...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 6 min read</span>
+                                <span><i class="fas fa-eye"></i> 4.1K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('top-engineering-colleges')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="exam-preparation">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="article-category">Exam Preparation</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>JEE Main 2024: Complete Preparation Strategy</h3>
+                        <p>Step-by-step preparation plan for JEE Main with subject-wise tips, time management, and mock tests...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 10 min read</span>
+                                <span><i class="fas fa-eye"></i> 5.6K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('jee-main-strategy')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="study-tips">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <div class="article-category">Study Tips</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>How to Create an Effective Study Schedule</h3>
+                        <p>Learn to balance subjects, allocate time efficiently, and maintain consistency in your studies...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 4 min read</span>
+                                <span><i class="fas fa-eye"></i> 2.1K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('study-schedule')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="career-planning">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="article-category">Career Planning</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Technology Careers: Future Skills to Learn Now</h3>
+                        <p>Explore emerging tech careers, required skills, and how to prepare for the future job market...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 8 min read</span>
+                                <span><i class="fas fa-eye"></i> 3.8K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('tech-careers')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="college-admission">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-rupee-sign"></i>
+                        </div>
+                        <div class="article-category">College Admission</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>Scholarship Guide: Funding Your Education</h3>
+                        <p>Complete list of scholarships, eligibility criteria, and application process for Indian students...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 6 min read</span>
+                                <span><i class="fas fa-eye"></i> 2.9K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('scholarship-guide')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="article-card" data-category="exam-preparation">
+                    <div class="article-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <div class="article-category">Exam Preparation</div>
+                    </div>
+                    <div class="article-content">
+                        <h3>NEET 2024: Biology Preparation Tips</h3>
+                        <p>Master biology for NEET with chapter-wise strategies, important topics, and memory techniques...</p>
+                        <div class="article-footer">
+                            <div class="article-meta">
+                                <span><i class="fas fa-clock"></i> 9 min read</span>
+                                <span><i class="fas fa-eye"></i> 4.5K views</span>
+                            </div>
+                            <button class="read-btn" onclick="openArticle('neet-biology')">Read More</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="load-more-section">
+                <button class="load-more-btn" onclick="loadMoreArticles()">
+                    Load More Articles <i class="fas fa-chevron-down"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Subscription -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Stay Updated with Career Tips</h2>
+                    <p>Get weekly career guidance, study tips, and exam updates directly in your inbox</p>
+                </div>
+                <div class="newsletter-form">
+                    <input type="email" id="newsletterEmail" placeholder="Enter your email address">
+                    <button onclick="subscribeNewsletter()" class="subscribe-btn">
+                        Subscribe <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="newsletter-benefits">
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Weekly study tips</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Career guidance updates</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Exam preparation alerts</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>College admission news</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-compass"></i>
+                        <span>CareerCompass</span>
+                    </div>
+                    <p>Guiding students towards their perfect career path - completely free!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="dashboard.html">Dashboard</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Blog Categories</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="filterArticles('study-tips')">Study Tips</a></li>
+                        <li><a href="#" onclick="filterArticles('career-planning')">Career Planning</a></li>
+                        <li><a href="#" onclick="filterArticles('college-admission')">College Admission</a></li>
+                        <li><a href="#" onclick="filterArticles('exam-preparation')">Exam Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +91-9876543210</p>
+                        <p><i class="fas fa-envelope"></i> support@careercompass.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Bhubaneswar, Odisha</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CareerCompass. All rights reserved. | Made with ❤️ for students</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+    <script src="blog-script.js"></script>
+</body>
+</html>

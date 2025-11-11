@@ -1,0 +1,1168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Career Guidance Services - CareerCompass</title>
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="index.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========================================
+         BACKGROUND ANIMATION
+    ======================================== -->
+    <div class="bg-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <!-- ========================================
+         HEADER NAVIGATION
+    ======================================== -->
+    <header class="header">
+        <nav class="nav">
+            <!-- Brand logo -->
+            <div class="logo">CareerCompass</div>
+            
+            <!-- Navigation menu -->
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#after-10th">After 10th</a></li>
+                <li><a href="#after-12th">After 12th</a></li>
+                <li><a href="#graduation">Graduation</a></li>
+                <li><a href="#career-paths">Career Paths</a></li>
+                <li><a href="#study-tools">Study Tools</a></li>
+            </ul>
+            
+            <!-- Authentication buttons -->
+            <div class="auth-buttons">
+                <button class="btn btn-outline" onclick="openModal('signin')">Student Login</button>
+                <button class="btn btn-primary" onclick="openModal('signup')">Join Free</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ========================================
+         MAIN CONTENT
+    ======================================== -->
+    <main class="main">
+        
+        <!-- ========================================
+             SERVICES HERO SECTION
+        ======================================== -->
+        <section class="services-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Complete Free Career Guidance Services</h1>
+                    <p>From career confusion to dream job - we guide students through every step of their educational and professional journey. Completely free, always.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>50+</h3>
+                            <p>Career Paths</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>500+</h3>
+                            <p>Colleges Listed</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>1000+</h3>
+                            <p>Study Plans</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>24/7</h3>
+                            <p>Support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             AFTER 10TH GUIDANCE SECTION
+        ======================================== -->
+        <section class="guidance-section" id="after-10th">
+            <div class="container">
+                <div class="section-header">
+                    <h2>After 10th Class - Choose Your Stream Wisely</h2>
+                    <p>The most crucial decision that shapes your entire career. Get expert guidance on stream selection.</p>
+                </div>
+
+                <div class="guidance-content">
+                    <div class="guidance-info">
+                        <h3>🎯 Stream Selection Guidance</h3>
+                        <p>Don't make the mistake of choosing the wrong stream. Our interest-based assessment helps you select the perfect path.</p>
+                        
+                        <div class="stream-options">
+                            <div class="stream-card" onclick="exploreStream('science')">
+                                <div class="stream-icon">🔬</div>
+                                <h4>Science (PCM/PCB)</h4>
+                                <p>Engineering, Medical, Research, Technology</p>
+                                <div class="stream-stats">
+                                    <span>📊 High Demand</span>
+                                    <span>💰 ₹3-50L+ Salary</span>
+                                </div>
+                            </div>
+
+                            <div class="stream-card" onclick="exploreStream('commerce')">
+                                <div class="stream-icon">📊</div>
+                                <h4>Commerce</h4>
+                                <p>CA, CS, Banking, Finance, Business</p>
+                                <div class="stream-stats">
+                                    <span>📊 Stable Career</span>
+                                    <span>💰 ₹3-40L+ Salary</span>
+                                </div>
+                            </div>
+
+                            <div class="stream-card" onclick="exploreStream('arts')">
+                                <div class="stream-icon">🎨</div>
+                                <h4>Arts/Humanities</h4>
+                                <p>Civil Services, Law, Psychology, Media</p>
+                                <div class="stream-stats">
+                                    <span>📊 Diverse Options</span>
+                                    <span>💰 ₹2-30L+ Salary</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="guidance-features">
+                            <h4>What We Provide After 10th:</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🧠</span>
+                                    <div>
+                                        <h5>Aptitude & Interest Assessment</h5>
+                                        <p>Scientific tests to identify your natural strengths</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏫</span>
+                                    <div>
+                                        <h5>Best Schools in Your City</h5>
+                                        <p>Top-rated schools with quality education</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📚</span>
+                                    <div>
+                                        <h5>Subject Combination Guide</h5>
+                                        <p>Perfect subject combinations for your goals</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎯</span>
+                                    <div>
+                                        <h5>2-Year Success Roadmap</h5>
+                                        <p>Detailed plan from 11th to college admission</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guidance-visual">
+                        <div class="visual-card">
+                            <h4>Success Timeline After 10th</h4>
+                            <div class="timeline">
+                                <div class="timeline-item">
+                                    <span class="timeline-dot"></span>
+                                    <div class="timeline-content">
+                                        <h5>Month 1-2</h5>
+                                        <p>Stream selection & school admission</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="timeline-dot"></span>
+                                    <div class="timeline-content">
+                                        <h5>11th Class</h5>
+                                        <p>Strong foundation building</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="timeline-dot"></span>
+                                    <div class="timeline-content">
+                                        <h5>12th Class</h5>
+                                        <p>Board exam prep + entrance exam prep</p>
+                                    </div>
+                                </div>
+                                <div class="timeline-item">
+                                    <span class="timeline-dot"></span>
+                                    <div class="timeline-content">
+                                        <h5>After 12th</h5>
+                                        <p>College admission & career start</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             AFTER 12TH GUIDANCE SECTION
+        ======================================== -->
+        <section class="guidance-section" id="after-12th">
+            <div class="container">
+                <div class="section-header">
+                    <h2>After 12th Class - Your Career Launchpad</h2>
+                    <p>The biggest career decision of your life. Choose the right course and college to secure your future.</p>
+                </div>
+
+                <div class="guidance-content reverse">
+                    <div class="guidance-visual">
+                        <div class="visual-card">
+                            <h4>Career Options After 12th</h4>
+                            <div class="career-options">
+                                <div class="option-item">
+                                    <span class="option-icon">⚙️</span>
+                                    <span class="option-text">Engineering (JEE)</span>
+                                </div>
+                                <div class="option-item">
+                                    <span class="option-icon">🏥</span>
+                                    <span class="option-text">Medical (NEET)</span>
+                                </div>
+                                <div class="option-item">
+                                    <span class="option-icon">📊</span>
+                                    <span class="option-text">Management (CAT)</span>
+                                </div>
+                                <div class="option-item">
+                                    <span class="option-icon">⚖️</span>
+                                    <span class="option-text">Law (CLAT)</span>
+                                </div>
+                                <div class="option-item">
+                                    <span class="option-icon">🎨</span>
+                                    <span class="option-text">Design (NIFT/NID)</span>
+                                </div>
+                                <div class="option-item">
+                                    <span class="option-icon">🏛️</span>
+                                    <span class="option-text">Civil Services</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guidance-info">
+                        <h3>🚀 College & Course Selection</h3>
+                        <p>Don't waste years in wrong courses. Get personalized recommendations based on your interests, abilities, and career goals.</p>
+                        
+                        <div class="guidance-features">
+                            <h4>Our Complete After 12th Guidance:</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎯</span>
+                                    <div>
+                                        <h5>Career Path Mapping</h5>
+                                        <p>Detailed analysis of all possible careers</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏫</span>
+                                    <div>
+                                        <h5>College Recommendations</h5>
+                                        <p>Best colleges in your budget and location</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📝</span>
+                                    <div>
+                                        <h5>Entrance Exam Strategy</h5>
+                                        <p>Preparation plans for JEE, NEET, CAT, etc.</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">💰</span>
+                                    <div>
+                                        <h5>Scholarship Information</h5>
+                                        <p>Financial aid and scholarship opportunities</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📅</span>
+                                    <div>
+                                        <h5>Admission Timeline</h5>
+                                        <p>Important dates and deadlines tracker</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📈</span>
+                                    <div>
+                                        <h5>Job Market Analysis</h5>
+                                        <p>Future job prospects and salary expectations</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             GRADUATION GUIDANCE SECTION
+        ======================================== -->
+        <section class="guidance-section" id="graduation">
+            <div class="container">
+                <div class="section-header">
+                    <h2>During Graduation - Skill Building & Career Preparation</h2>
+                    <p>Make your graduation years count. Build skills, gain experience, and prepare for your dream career.</p>
+                </div>
+
+                <div class="guidance-content">
+                    <div class="guidance-info">
+                        <h3>🛠️ Skill Development & Job Preparation</h3>
+                        <p>Graduation is not just about getting a degree. It's about building skills that employers want.</p>
+                        
+                        <div class="skill-categories">
+                            <div class="skill-category">
+                                <h4>💻 Technical Skills</h4>
+                                <div class="skill-list">
+                                    <span class="skill-tag">Programming</span>
+                                    <span class="skill-tag">Data Analysis</span>
+                                    <span class="skill-tag">Digital Marketing</span>
+                                    <span class="skill-tag">AI/ML</span>
+                                    <span class="skill-tag">Web Development</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>🗣️ Soft Skills</h4>
+                                <div class="skill-list">
+                                    <span class="skill-tag">Communication</span>
+                                    <span class="skill-tag">Leadership</span>
+                                    <span class="skill-tag">Problem Solving</span>
+                                    <span class="skill-tag">Time Management</span>
+                                    <span class="skill-tag">Teamwork</span>
+                                </div>
+                            </div>
+
+                            <div class="skill-category">
+                                <h4>🎯 Industry Skills</h4>
+                                <div class="skill-list">
+                                    <span class="skill-tag">Project Management</span>
+                                    <span class="skill-tag">Business Analysis</span>
+                                    <span class="skill-tag">Financial Planning</span>
+                                    <span class="skill-tag">Research Methods</span>
+                                    <span class="skill-tag">Quality Control</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="guidance-features">
+                            <h4>Graduation Success Strategy:</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">📚</span>
+                                    <div>
+                                        <h5>Smart Study Plans</h5>
+                                        <p>Semester-wise study schedules for high grades</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">💼</span>
+                                    <div>
+                                        <h5>Internship Opportunities</h5>
+                                        <p>Find relevant internships to gain experience</p>
+                                    </div>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏆</span>
+                                    <div>
+                                        <h5>Project Ideas</h5>
+                                        <p>Industry-relevant projects to build portfolio</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="guidance-visual">
+                        <div class="visual-card">
+                            <h4>Year-wise Graduation Plan</h4>
+                            <div class="graduation-plan">
+                                <div class="year-plan">
+                                    <h5>1st Year</h5>
+                                    <ul>
+                                        <li>Focus on fundamentals</li>
+                                        <li>Explore different fields</li>
+                                        <li>Build basic skills</li>
+                                    </ul>
+                                </div>
+                                <div class="year-plan">
+                                    <h5>2nd Year</h5>
+                                    <ul>
+                                        <li>Choose specialization</li>
+                                        <li>Start skill development</li>
+                                        <li>Join clubs/societies</li>
+                                    </ul>
+                                </div>
+                                <div class="year-plan">
+                                    <h5>3rd Year</h5>
+                                    <ul>
+                                        <li>Apply for internships</li>
+                                        <li>Build projects</li>
+                                        <li>Prepare for placements</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             DETAILED CAREER PATHS SECTION
+        ======================================== -->
+        <section class="career-paths-section" id="career-paths">
+            <div class="container">
+                <div class="section-header">
+                    <h2>50+ Career Paths - Find Your Perfect Match</h2>
+                    <p>Detailed information about salary, job opportunities, required skills, and growth prospects for every career.</p>
+                </div>
+
+                <div class="career-categories">
+                    
+                    <!-- Technology Careers -->
+                    <div class="career-category">
+                        <h3>💻 Technology & IT Careers</h3>
+                        <div class="careers-grid">
+                            <div class="career-item" onclick="showCareerDetails('software-engineer')">
+                                <h4>Software Engineer</h4>
+                                <p class="career-salary">₹4-25L per year</p>
+                                <p class="career-demand">🔥 Very High Demand</p>
+                                <div class="career-skills">
+                                    <span>Programming</span>
+                                    <span>Problem Solving</span>
+                                    <span>Logic</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('data-scientist')">
+                                <h4>Data Scientist</h4>
+                                <p class="career-salary">₹6-40L per year</p>
+                                <p class="career-demand">🔥 Very High Demand</p>
+                                <div class="career-skills">
+                                    <span>Python/R</span>
+                                    <span>Statistics</span>
+                                    <span>Analytics</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('cybersecurity')">
+                                <h4>Cybersecurity Expert</h4>
+                                <p class="career-salary">₹5-35L per year</p>
+                                <p class="career-demand">🔥 High Demand</p>
+                                <div class="career-skills">
+                                    <span>Security</span>
+                                    <span>Networking</span>
+                                    <span>Ethical Hacking</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Medical Careers -->
+                    <div class="career-category">
+                        <h3>🏥 Medical & Healthcare Careers</h3>
+                        <div class="careers-grid">
+                            <div class="career-item" onclick="showCareerDetails('doctor')">
+                                <h4>Doctor (MBBS/Specialist)</h4>
+                                <p class="career-salary">₹6-50L per year</p>
+                                <p class="career-demand">🔥 Always in Demand</p>
+                                <div class="career-skills">
+                                    <span>Medical Knowledge</span>
+                                    <span>Empathy</span>
+                                    <span>Decision Making</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('pharmacist')">
+                                <h4>Pharmacist</h4>
+                                <p class="career-salary">₹3-15L per year</p>
+                                <p class="career-demand">🔥 Stable Demand</p>
+                                <div class="career-skills">
+                                    <span>Drug Knowledge</span>
+                                    <span>Attention to Detail</span>
+                                    <span>Patient Care</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('physiotherapist')">
+                                <h4>Physiotherapist</h4>
+                                <p class="career-salary">₹2-12L per year</p>
+                                <p class="career-demand">📈 Growing Demand</p>
+                                <div class="career-skills">
+                                    <span>Anatomy</span>
+                                    <span>Manual Therapy</span>
+                                    <span>Patient Care</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Engineering Careers -->
+                    <div class="career-category">
+                        <h3>⚙️ Engineering Careers</h3>
+                        <div class="careers-grid">
+                            <div class="career-item" onclick="showCareerDetails('civil-engineer')">
+                                <h4>Civil Engineer</h4>
+                                <p class="career-salary">₹3-20L per year</p>
+                                <p class="career-demand">🔥 High Demand</p>
+                                <div class="career-skills">
+                                    <span>AutoCAD</span>
+                                    <span>Project Management</span>
+                                    <span>Mathematics</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('mechanical-engineer')">
+                                <h4>Mechanical Engineer</h4>
+                                <p class="career-salary">₹3-25L per year</p>
+                                <p class="career-demand">🔥 Consistent Demand</p>
+                                <div class="career-skills">
+                                    <span>CAD/CAM</span>
+                                    <span>Manufacturing</span>
+                                    <span>Innovation</span>
+                                </div>
+                            </div>
+
+                            <div class="career-item" onclick="showCareerDetails('electrical-engineer')">
+                                <h4>Electrical Engineer</h4>
+                                <p class="career-salary">₹3-22L per year</p>
+                                <p class="career-demand">🔥 Stable Demand</p>
+                                <div class="career-skills">
+                                    <span>Circuit Design</span>
+                                    <span>Power Systems</span>
+                                    <span>Problem Solving</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="career-cta">
+                    <p>Want to see detailed information about all careers including salary, job opportunities, and required skills?</p>
+                    <button class="btn btn-primary" onclick="openModal('career-test')">Get Personalized Career Report</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             STUDY TOOLS & RESOURCES SECTION
+        ======================================== -->
+        <section class="study-tools-section" id="study-tools">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Free Study Tools & Resources</h2>
+                    <p>Everything you need to succeed academically and professionally - completely free forever.</p>
+                </div>
+
+                <div class="tools-grid">
+                    
+                    <!-- Study Planner -->
+                    <div class="tool-card">
+                        <div class="tool-icon">📅</div>
+                        <h3>Smart Study Planner</h3>
+                        <p>AI-powered study schedules based on your syllabus, goals, and available time.</p>
+                        <ul class="tool-features">
+                            <li>✅ Personalized daily schedules</li>
+                            <li>✅ Automatic progress tracking</li>
+                            <li>✅ Smart reminders</li>
+                            <li>✅ Revision alerts</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool('career-calendar')">Access Calendar</button>
+                    </div>
+
+                    <!-- Progress Tracker -->
+                    <div class="tool-card">
+                        <div class="tool-icon">📈</div>
+                        <h3>Academic Progress Tracker</h3>
+                        <p>Monitor your academic performance and get insights to improve your grades.</p>
+                        <ul class="tool-features">
+                            <li>✅ Grade tracking</li>
+                            <li>✅ Subject-wise analysis</li>
+                            <li>✅ Improvement suggestions</li>
+                            <li>✅ Parent reports</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool('progress-tracker')">Track Progress</button>
+                    </div>
+
+                    <!-- College Finder -->
+                    <div class="tool-card">
+                        <div class="tool-icon">🏫</div>
+                        <h3>College Finder Tool</h3>
+                        <p>Find the best colleges in your city based on your budget, course, and preferences.</p>
+                        <ul class="tool-features">
+                            <li>✅ Location-based search</li>
+                            <li>✅ Fee structure comparison</li>
+                            <li>✅ Placement records</li>
+                            <li>✅ Admission requirements</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool('college-finder')">Find Colleges</button>
+                    </div>
+
+                    <!-- Skill Assessment -->
+                    <div class="tool-card">
+                        <div class="tool-icon">🧠</div>
+                        <h3>Skills Assessment Test</h3>
+                        <p>Identify your strengths and weaknesses to focus on skill development.</p>
+                        <ul class="tool-features">
+                            <li>✅ Comprehensive skill tests</li>
+                            <li>✅ Personalized recommendations</li>
+                            <li>✅ Learning resources</li>
+                            <li>✅ Progress monitoring</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool('skills-test')">Take Test</button>
+                    </div>
+
+                    <!-- Project Ideas -->
+                    <div class="tool-card">
+                        <div class="tool-icon">💡</div>
+                        <h3>Project Ideas Generator</h3>
+                        <p>Get field-specific project ideas to build your portfolio and gain practical experience.</p>
+                        <ul class="tool-features">
+                            <li>✅ Field-specific projects</li>
+                            <li>✅ Difficulty levels</li>
+                            <li>✅ Step-by-step guides</li>
+                            <li>✅ Portfolio building tips</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool('project-ideas')">Get Ideas</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SUCCESS STORIES SECTION
+        ======================================== -->
+        <section class="success-stories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Student Success Stories</h2>
+                    <p>Real students who transformed their careers with our free guidance</p>
+                </div>
+
+                <div class="stories-grid">
+                    <div class="story-card">
+                        <div class="student-info">
+                            <div class="student-avatar">👨‍🎓</div>
+                            <div class="student-details">
+                                <h4>Rahul Sharma</h4>
+                                <p>From Confusion to IIT Delhi</p>
+                                <span class="story-tag">After 10th Guidance</span>
+                            </div>
+                        </div>
+                        <div class="story-content">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <p>"I was totally confused about stream selection after 10th. CareerCompass helped me discover my interest in technology through their assessment test. Now I'm studying Computer Science at IIT Delhi!"</p>
+                            <div class="story-outcome">
+                                <span>🎯 Stream: Science (PCM)</span>
+                                <span>🏫 College: IIT Delhi</span>
+                                <span>💰 Package: ₹25L</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="student-info">
+                            <div class="student-avatar">👩‍⚕️</div>
+                            <div class="student-details">
+                                <h4>Priya Patel</h4>
+                                <p>From Commerce to Doctor</p>
+                                <span class="story-tag">Career Switch</span>
+                            </div>
+                        </div>
+                        <div class="story-content">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <p>"I chose Commerce in 11th but realized my passion was in helping people. CareerCompass guided me to switch to Medical and provided a complete preparation strategy. I cleared NEET and got admission in AIIMS!"</p>
+                            <div class="story-outcome">
+                                <span>🎯 Switch: Commerce to Medical</span>
+                                <span>🏥 College: AIIMS</span>
+                                <span>💪 NEET Rank: 1250</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="student-info">
+                            <div class="student-avatar">👨‍💼</div>
+                            <div class="student-details">
+                                <h4>Amit Kumar</h4>
+                                <p>From Average Student to Google</p>
+                                <span class="story-tag">Graduation Guidance</span>
+                            </div>
+                        </div>
+                        <div class="story-content">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <p>"During graduation, CareerCompass helped me build relevant skills and projects. Their career guidance helped me focus on the right technologies. I got placed at Google with a ₹45L package!"</p>
+                            <div class="story-outcome">
+                                <span>🎯 Field: Software Engineering</span>
+                                <span>🏢 Company: Google</span>
+                                <span>💰 Package: ₹45L</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="student-info">
+                            <div class="student-avatar">👩‍🎨</div>
+                            <div class="student-details">
+                                <h4>Sneha Gupta</h4>
+                                <p>From Arts to Design Success</p>
+                                <span class="story-tag">Creative Career</span>
+                            </div>
+                        </div>
+                        <div class="story-content">
+                            <div class="stars">⭐⭐⭐⭐⭐</div>
+                            <p>"Everyone said Arts has no future, but CareerCompass showed me amazing career options in design and media. I'm now a successful UI/UX designer at a top startup with great salary!"</p>
+                            <div class="story-outcome">
+                                <span>🎯 Field: UI/UX Design</span>
+                                <span>🚀 Company: Startup</span>
+                                <span>💰 Package: ₹18L</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             WHY COMPLETELY FREE SECTION
+        ======================================== -->
+        <section class="why-free-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Is Everything 100% Free?</h2>
+                    <p>We believe quality career guidance should be accessible to every student, regardless of financial background</p>
+                </div>
+
+                <div class="free-reasons">
+                    <div class="reason-card">
+                        <div class="reason-icon">❤️</div>
+                        <h3>Our Mission</h3>
+                        <p>We're passionate about helping students avoid wrong career choices. Your success is our reward.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🌟</div>
+                        <h3>Equal Opportunities</h3>
+                        <p>Every student deserves proper guidance, not just those who can afford expensive counselors.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">🤝</div>
+                        <h3>Community Impact</h3>
+                        <p>When students succeed, our entire society benefits. We're investing in India's future talent.</p>
+                    </div>
+
+                    <div class="reason-card">
+                        <div class="reason-icon">📈</div>
+                        <h3>Long-term Vision</h3>
+                        <p>Today's well-guided students become tomorrow's successful professionals who help others.</p>
+                    </div>
+                </div>
+
+                <div class="free-promise">
+                    <h3>Our Promise to You</h3>
+                    <div class="promise-points">
+                        <div class="promise-item">
+                            <span class="promise-icon">✅</span>
+                            <span>No hidden charges - Ever</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✅</span>
+                            <span>No premium plans or upgrades</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✅</span>
+                            <span>Complete guidance without any cost</span>
+                        </div>
+                        <div class="promise-item">
+                            <span class="promise-icon">✅</span>
+                            <span>Support until you achieve your goals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             GET STARTED SECTION
+        ======================================== -->
+        <section class="get-started-section">
+            <div class="container">
+                <div class="get-started-content">
+                    <h2>Ready to Build Your Dream Career?</h2>
+                    <p>Join thousands of students who have already started their success journey with our free guidance platform.</p>
+                    
+                    <div class="start-options">
+                        <div class="start-option">
+                            <h3>🚀 Quick Start</h3>
+                            <p>Take our free career test and get instant recommendations</p>
+                            <button class="btn btn-primary" onclick="openModal('career-test')">Take Career Test</button>
+                        </div>
+
+                        <div class="start-option">
+                            <h3>💬 Expert Guidance</h3>
+                            <p>Talk to our career counselors for personalized advice</p>
+                            <button class="btn btn-outline" onclick="openModal('signup')">Get Expert Help</button>
+                        </div>
+
+                        <div class="start-option">
+                            <h3>📚 Explore Resources</h3>
+                            <p>Browse our free tools and study resources</p>
+                            <button class="btn btn-outline" onclick="scrollToSection('study-tools')">View Resources</button>
+                        </div>
+                    </div>
+
+                    <div class="contact-team">
+                        <h3>Need Immediate Help?</h3>
+                        <div class="team-contact">
+                            <div class="contact-item">
+                                <span class="contact-icon">💬</span>
+                                <div>
+                                    <h4>WhatsApp Support</h4>
+                                    <p>+91-9876543210 (9 AM - 6 PM)</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <span class="contact-icon">📧</span>
+                                <div>
+                                    <h4>Email Guidance</h4>
+                                    <p>support@careercompass.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             FOOTER SECTION
+        ======================================== -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>CareerCompass</h4>
+                        <p>India's largest free career guidance platform. Helping students build successful futures through personalized guidance and support.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">📘 Facebook</a>
+                            <a href="#" class="social-link">📷 Instagram</a>
+                            <a href="#" class="social-link">💼 LinkedIn</a>
+                            <a href="#" class="social-link">🐦 Twitter</a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Free Guidance Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#after-10th">After 10th Stream Selection</a></li>
+                            <li><a href="#after-12th">After 12th College Guidance</a></li>
+                            <li><a href="#graduation">Graduation Skill Building</a></li>
+                            <li><a href="#career-paths">50+ Career Path Details</a></li>
+                            <li><a href="#study-tools">Free Study Tools</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Popular Career Fields</h4>
+                        <ul class="footer-links">
+                            <li><a href="#career-paths">Technology & IT</a></li>
+                            <li><a href="#career-paths">Medical & Healthcare</a></li>
+                            <li><a href="#career-paths">Engineering</a></li>
+                            <li><a href="#career-paths">Business & Finance</a></li>
+                            <li><a href="#career-paths">Creative & Design</a></li>
+                            <li><a href="#career-paths">Government Services</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-section">
+                        <h4>Contact Our Team</h4>
+                        <ul class="footer-links">
+                            <li>💬 WhatsApp: +91-9876543210</li>
+                            <li>📧 support@careercompass.com</li>
+                            <li>🕒 Mon-Sat: 9 AM - 6 PM</li>
+                            <li>🎯 100% Free Guidance</li>
+                            <li>📍 Available Pan India</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <p>&copy; 2024 CareerCompass - Free Career Guidance Platform. Empowering students across India.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Free Service Guarantee</a>
+                        <a href="index.html">Back to Home</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ========================================
+         MODALS SECTION
+    ======================================== -->
+    
+    <!-- Student Login Modal -->
+    <div id="signinModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signin')">&times;</span>
+            <div class="modal-header">
+                <h2>Continue Your Journey</h2>
+                <p>Access your personalized career guidance dashboard</p>
+            </div>
+            
+            <form onsubmit="handleAuth(event, 'signin')">
+                <div class="form-group">
+                    <label>Email or Phone Number</label>
+                    <input type="text" name="email" placeholder="Enter email or phone" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="password" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="remember">
+                        <span class="checkmark"></span>
+                        Keep me logged in
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="btn btn-primary auth-btn">
+                    <span class="btn-text">Access Dashboard</span>
+                    <span class="btn-loading" style="display: none;">
+                        <div class="loading"></div>
+                    </span>
+                </button>
+            </form>
+            
+            <p class="auth-switch">
+                New student? 
+                <a href="#" onclick="switchModal('signup')">Join Free</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Student Registration Modal -->
+    <div id="signupModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('signup')">&times;</span>
+            <div class="modal-header">
+                <h2>Join CareerCompass Free</h2>
+                <p>Get personalized career guidance and build your future</p>
+            </div>
+            
+            <form onsubmit="handleAuth(event, 'signup')">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" name="firstname" placeholder="First name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" name="lastname" placeholder="Last name" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" name="email" placeholder="your.email@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>WhatsApp Number</label>
+                    <input type="tel" name="phone" placeholder="+91 9876543210" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Current Education Level</label>
+                    <select name="education_level" required>
+                        <option value="">Select your current level</option>
+                        <option value="10th-studying">Currently in 10th Class</option>
+                        <option value="10th-completed">10th Completed</option>
+                        <option value="11th-studying">Currently in 11th Class</option>
+                        <option value="12th-studying">Currently in 12th Class</option>
+                        <option value="12th-completed">12th Completed</option>
+                        <option value="graduation-1st">Graduation 1st Year</option>
+                        <option value="graduation-2nd">Graduation 2nd Year</option>
+                        <option value="graduation-3rd">Graduation 3rd Year</option>
+                        <option value="graduation-final">Graduation Final Year</option>
+                        <option value="graduate">Graduated</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Your City</label>
+                    <input type="text" name="city" placeholder="Your city name" required>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Create Password</label>
+                        <input type="password" name="password" placeholder="Create password" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Confirm Password</label>
+                        <input type="password" name="confirmPassword" placeholder="Confirm password" required>
+                    </div>
+                </div>
+                
+                <div class="form-options">
+                    <label class="checkbox-label">
+                        <input type="checkbox" name="terms" required>
+                        <span class="checkmark"></span>
+                        I want to receive free career guidance and updates
+                    </label>
+                </div>
+                
+                <button type="submit" class="btn btn-primary auth-btn">
+                    <span class="btn-text">Start Free Guidance</span>
+                    <span class="btn-loading" style="display: none;">
+                        <div class="loading"></div>
+                    </span>
+                </button>
+
+                <p class="signup-note">
+                    🎯 <strong>Completely Free</strong> - No charges, no premium plans, just free guidance
+                </p>
+            </form>
+            
+            <p class="auth-switch">
+                Already registered? 
+                <a href="#" onclick="switchModal('signin')">Student Login</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Career Test Modal (same as homepage) -->
+    <div id="career-testModal" class="modal modal-large">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('career-test')">&times;</span>
+            <div class="modal-header">
+                <h2>Free Career Assessment Test</h2>
+                <p>Get detailed career recommendations in just 5 minutes</p>
+            </div>
+            
+            <div class="career-test-content">
+                <div class="test-info">
+                    <h3>Get Your Complete Career Report:</h3>
+                    <div class="test-benefits">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🎯</span>
+                            <span>Top 5 career recommendations for you</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🏫</span>
+                            <span>Best colleges in your city with fees</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">📚</span>
+                            <span>Complete study roadmap with timeline</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">💰</span>
+                            <span>Expected salary and job opportunities</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🛠️</span>
+                            <span>Skills to learn and projects to build</span>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">📅</span>
+                            <span>Personalized study schedule</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="career-test-form" onsubmit="startCareerTest(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Age</label>
+                            <input type="number" name="age" min="14" max="30" placeholder="Your age" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>WhatsApp Number</label>
+                            <input type="tel" name="phone" placeholder="+91 9876543210" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current Education Status</label>
+                        <select name="education" required>
+                            <option value="">Select your current status</option>
+                            <option value="10th-studying">Currently studying in 10th</option>
+                            <option value="10th-completed">10th completed</option>
+                            <option value="12th-studying">Currently studying in 12th</option>
+                            <option value="12th-completed">12th completed</option>
+                            <option value="graduation-pursuing">Pursuing graduation</option>
+                            <option value="graduation-completed">Graduation completed</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Your City</label>
+                        <input type="text" name="city" placeholder="Your city name" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span class="btn-text">Get Free Career Report</span>
+                        <span class="btn-loading" style="display: none;">
+                            <div class="loading"></div>
+                        </span>
+                    </button>
+
+                    <p class="test-note">
+                        ⏱️ Takes 5-7 minutes | 📱 Report sent via WhatsApp & Email | 🎯 100% Free
+                    </p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <span class="toast-icon">✓</span>
+            <span class="toast-message">Action completed successfully!</span>
+        </div>
+    </div>
+
+    <!-- JavaScript file link -->
+    <script src="index.js"></script>
+</body>
+</html>('study-planner')">Create Study Plan</button>
+                    </div>
+
+                    <!-- Career Calendar -->
+                    <div class="tool-card">
+                        <div class="tool-icon">🗓️</div>
+                        <h3>Career Timeline Calendar</h3>
+                        <p>Never miss important deadlines for admissions, exams, scholarships, and applications.</p>
+                        <ul class="tool-features">
+                            <li>✅ Exam dates & deadlines</li>
+                            <li>✅ Admission timelines</li>
+                            <li>✅ Scholarship opportunities</li>
+                            <li>✅ WhatsApp notifications</li>
+                        </ul>
+                        <button class="btn btn-primary" onclick="openTool
